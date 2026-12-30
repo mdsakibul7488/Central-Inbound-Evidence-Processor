@@ -1,0 +1,7 @@
+{
+  "verified_folder": "G:/My Drive/CENTRAL INBOUND - TICKET EVIDENCE/VERIFIED",
+  "ocr_seconds": 3.5,
+  "frame_step": 0.4,
+  "upscale": 2.5,
+  "id_regex": "\\b[A-Z]{2}\\d{6}[A-Z0-9]{6}\\b"
+}
